@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>J4! F|4g - Home</title>
+  <style>
+    body {
+        margin: 0;
+        font-family: "Courier New", monospace;
+        background: url("/assets/Black-Wall.jpg") no-repeat center center fixed;
+        background-size: cover;
+        color: #00ff00;
+    }
+
+    /* Optional green tint (makes text pop) */
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 30, 0, 0.55);  /* greenish overlay */
+        z-index: -1;
+    }
+
+
+    header {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 20, 0, 0.9);
+      border-bottom: 1px solid #00ff00;
+      padding: 15px 40px;
+      box-shadow: 0 0 15px #00ff00;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #00ff00;
+      text-shadow: 0 0 8px #00ff00;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #00ff00;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.25s;
+    }
+
+    nav a:hover {
+      color: black;
+      background: #00ff00;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      text-shadow: 0 0 15px #00ff00;
+      margin-bottom: 40px;
+    }
+
+    /* === Meme Gallery Grid === */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      padding: 0 60px;
+      justify-items: center;
+    }
+
+    .meme {
+      background: rgba(0, 30, 0, 0.85);
+      border: 1px solid #00ff00;
+      border-radius: 10px;
+      box-shadow: 0 0 15px #00ff00;
+      width: 100%;
+      max-width: 320px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .meme:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px #00ff00;
+    }
+
+    .meme img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid #00ff00;
+    }
+
+    .meme-content {
+      padding: 10px;
+    }
+
+    .title {
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #bfffbf;
+    }
+
+    .meme p {
+      font-size: 0.9em;
+      color: #9fffa0;
+      margin: 0;
+    }
+
+    .about {
+      background: rgba(0, 20, 0, 0.9);
+      border-top: 1px solid #00ff00;
+      padding: 40px;
+      margin-top: 50px;
+      text-align: center;
+      box-shadow: 0 -2px 20px #00ff00;
+    }
+
+    .about h2 {
+      text-shadow: 0 0 10px #00ff00;
+      margin-bottom: 15px;
+    }
+
+    .about p {
+      width: 80%;
+      margin: 0 auto;
+      line-height: 1.6;
+      color: #b6ffb6;
+    }
+  
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9em;
+      background: black;
+      border-top: 1px solid #00ff00;
+    }
+
+    @media (max-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">⚡ J4! F|4g ⚡</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Welcome to J4! F|4g</h1>
+    <div class="gallery">
+      <!-- 10 meme cards -->
+      <div class="meme"><img src="./assets/1_GI-td9gs8D5OKZd19mAOqA.png"><div class="meme-content"><div class="title">Meme 1</div><p>When you finally fix the bug… but the website breaks.</p></div></div>
+      <div class="meme"><img src="./assets/26am.jpg"><div class="meme-content"><div class="title">Meme 2</div><p>Me after changing one line of code: I am a god.</p></div></div>
+      <div class="meme"><img src="./assets/istockphoto-810272740-612x612.jpg"><div class="meme-content"><div class="title">Meme 3</div><p>When your code works on the first try… suspicious.</p></div></div>
+      <div class="meme"><img src="./assets/random-question-but-does-anyone-have-versions-of-this-cat-v0-ya8qikz9kn0f1.webp"><div class="meme-content"><div class="title">Meme 4</div><p>"Works on my machine" — the most dangerous phrase.</p></div></div>
+      <div class="meme"><img src="./assets/istockphoto-2151625435-612x612.jpg"><div class="meme-content"><div class="title">Meme 5</div><p>Debugging: staring at the console until the error apologizes.</p></div></div>
+      <div class="meme"><img src="./assets/WhatsApp Image 2025-11-04 at 13.24.33.jpeg"><div class="meme-content"><div class="title">Meme 6</div><p>When you comment out one line and the whole app collapses.</p></div></div>
+      <div class="meme"><img src="./assets/mokeydeluffy.jpeg"><div class="meme-content"><div class="title">Meme 7</div><p>That feeling when CI passes but production still cries.</p></div></div>
+      <div class="meme"><img src="./assets/2d3al6.jpg"><div class="meme-content"><div class="title">Meme 8</div><p>Stack Overflow gave me the answer—pretend I understood it.</p></div></div>
+      <div class="meme"><img src="./assets/8d281e926e65c0d6d05e444b66360fa1.jpg"><div class="title">Meme 9</div><p>When you rollback and pray the old bug doesn't return.</p></div></div>
+      
+    </div>
+  </main>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      J4! F|4g is a fun, tech-inspired space for hackers, learners, and meme lovers. 
+      We blend cybersecurity humor with real learning — chaos with curiosity. 
+      Welcome to the flag hunt.
+    </p>
+  </section>
+
+  <footer id="contact">
+    <p>Contact: <a href="mailto:j4iflag@cybermail.com" style="color:#00ff00;">j4iflag@cybermail.com</a></p>
+    <p>© 2025 J4! F|4g | All Rights Reserved</p>
+  </footer>
+</body>
+</html>

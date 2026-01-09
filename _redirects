@@ -1,0 +1,9 @@
+{
+  "redirects":[
+    {"source": "/admin", "destination": "/403.html", "statusCode": 403},
+    {"source": "/backup", "destination": "/backup/check.html", "statusCode": 200},
+    {"source": "/secret", "destination": "/secret/secret.txt", "statusCode": 200},
+    {"source": "/message", "destination": "/message/message.html", "statusCode": 200},
+    {"source": "/login", "destination": "/login.html", "statusCode": 200}
+  ]
+}

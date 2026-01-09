@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>System Backup Status</title>
+<link rel="stylesheet" href="../style.css">
+
+<style>
+    body {
+        font-family: "Courier New", monospace;
+        background-color: #000;
+        color: #00ff00;
+        padding: 20px;
+    }
+
+    .container {
+        background: rgba(0, 30, 0, 0.7);
+        border: 2px solid #00ff00;
+        padding: 20px;
+        border-radius: 10px;
+        width: 70%;
+        margin: auto;
+        box-shadow: 0 0 15px #00ff00;
+    }
+
+    h1 {
+        text-align: center;
+        text-shadow: 0 0 10px #00ff00;
+    }
+
+    .backup-item {
+        margin: 20px 0;
+        padding: 15px;
+        border: 1px solid #00ff00;
+        border-radius: 8px;
+        background: rgba(0, 60, 0, 0.4);
+    }
+
+
+    .hidden-link {
+        display: block;
+        margin-top: 15px;
+        opacity: 0.18;
+        font-size: 0.9rem;
+        text-decoration: none;
+        color: #00ff00;
+        cursor: pointer;
+        text-align: right;
+    }
+
+    .hidden-link:hover {
+        opacity: 1;
+        text-shadow: 0 0 10px #00ff00;
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Backup Dashboard</h1>
+    <p>System Backup Logs (Last 24 Hours)</p>
+
+    <div class="backup-item">
+        <strong>Backup Job #2381</strong><br>
+        Status: ✔ Completed<br>
+        File Count: 124<br>
+        Size: 482MB<br>
+        Time: 02:13 AM
+    </div>
+
+    <div class="backup-item">
+        <strong>Backup Job #2382</strong><br>
+        Status: ✔ Completed<br>
+        File Count: 98<br>
+        Size: 354MB<br>
+        Time: 06:42 AM
+    </div>
+
+    <div class="backup-item">
+        <strong>Backup Job #2383</strong><br>
+        Status: ⚠ Partial<br>
+        File Count: 52<br>
+        Size: 189MB<br>
+        Time: 09:10 AM
+    </div>
+
+    <div class="backup-item">
+        <strong>Backup Job #2384</strong><br>
+        Status: ❌ Failed<br>
+        Reason: Metadata corruption detected.<br>
+        Recommended Action: Manual Archive Inspection Required.
+    </div>
+    <a href="archieve.html" class="hidden-link">
+        View Raw Backup Archive ➤
+    </a>
+
+</div>
+</body>
+</html>

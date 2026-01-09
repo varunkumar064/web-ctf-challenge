@@ -1,0 +1,10 @@
+# Cloudflare
+.cloudflared/
+*.pem
+*.json
+
+# OS files
+.DS_Store
+
+# Logs
+*.log

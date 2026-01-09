@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Backup Files</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body{
+      font-family: "Courier New", monospace;
+      background: #000;
+      color: #00ff00;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      margin:0;
+    }
+    .box{
+      background: rgba(0,20,0,0.9);
+      border:1px solid #00ff00;
+      padding:24px;
+      width:90%;
+      max-width:520px;
+      border-radius:8px;
+      text-align:center;
+    }
+    a.download {
+      display:inline-block;
+      margin-top:18px;
+      padding:10px 18px;
+      background:#00ff00;
+      color:#000;
+      font-weight:bold;
+      text-decoration:none;
+      border-radius:6px;
+    }
+    a.download:hover{ filter:brightness(0.95); transform:translateY(-2px); }
+    p.small{ color:#b9ffb9; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Backup Archive</h1>
+    <p class="small">This file was archived for safekeeping. Download it if you need a copy.</p>
+
+    <!-- simple download link (works in all modern browsers) -->
+    <a class="download" href="monarch.txt" download="backup_archieve.txt">Download archive</a>
+
+    <p class="small">If your browser displays the text instead of downloading, use the "force download" header (configured on the server).</p>
+  </div>
+</body>
+</html>
